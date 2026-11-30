@@ -56,6 +56,20 @@ uv run experimentos       # roda os três experimentos e grava docs/experimentos
 uv run python -m pytest   # testes (o de integração é pulado se o Ollama não estiver rodando)
 ```
 
+## Atividade da Aula 1
+
+- [x] Repositório no GitHub com a estrutura do projeto (slide 37)
+- [x] Primeira chamada a um LLM dentro do projeto (`uv run primeira-chamada`)
+- [x] Três experimentos registrados em [`docs/experimentos.md`](docs/experimentos.md)
+
+Resumo dos experimentos:
+
+- A mesma pergunta gera respostas diferentes.
+- Sem acesso aos dados, o modelo pode inventar números.
+- Com o plano de contas no contexto, o Llama acertou o lançamento: débito 4.1.2 e crédito 1.1.2.
+
+Ou seja, um agente precisa de ferramentas, contexto e controle.
+
 ## Boas práticas adotadas
 
 - Um ambiente virtual por projeto (`uv`, pasta `.venv`).

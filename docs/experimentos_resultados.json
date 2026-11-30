@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "data": "30/11/2026 12:15",
+    "modelos": [
+      "llama3.2:3b",
+      "deepseek-r1:1.5b"
+    ],
+    "temperatura": 0.7
+  },
+  "registros": [
+    {
+      "experimento": 1,
+      "variante": "rodada 1",
+      "modelo": "llama3.2:3b",
+      "temperatura": 0.7,
+      "segundos": 13.7,
+      "resposta": "A compra de papel e toner por R$ 480,00 deve ser classificada na conta contábil 3301 - \"Papéis, pastas e outros materiais de escritório\".",
+      "raciocinio_caracteres": 0
+    },
+    {
+      "experimento": 1,
+      "variante": "rodada 2",
+      "modelo": "llama3.2:3b",
+      "temperatura": 0.7,
+      "segundos": 9.9,
+      "resposta": "Você deve classificar essa compra como \"Ativos\" - mais especificamente, \"Bens de capital\", pois se trata de um ativo que pode ser utilizado nos próximos anos.",
+      "raciocinio_caracteres": 0
+    },
+    {
+      "experimento": 1,
+      "variante": "rodada 1",
+      "modelo": "deepseek-r1:1.5b",
+      "temperatura": 0.7,
+      "segundos": 39.1,
+      "resposta": "A compra de papel e toner é classificada no **Contato de Assuntos EmCondicionais** (CACE) no **Contato de Assuntos EmCondicionais (CACE)**.",
+      "raciocinio_caracteres": 1261
+    },
+    {
+      "experimento": 1,
+      "variante": "rodada 2",
+      "modelo": "deepseek-r1:1.5b",
+      "temperatura": 0.7,
+      "segundos": 23.3,
+      "resposta": "As contas que contêm R$ 480,00 são:\n\n- Both total\n- Both individual",
+      "raciocinio_caracteres": 698
+    },
+    {
+      "experimento": 1,
+      "variante": "controle temperatura 0, rodada 1",
+      "modelo": "llama3.2:3b",
+      "temperatura": 0.0,
+      "segundos": 6.7,
+      "resposta": "A compra de papel e toner deve ser classificada na conta contábil 432 - Papel e outros materiais de escritório.",
+      "raciocinio_caracteres": 0
+    },
+    {
+      "experimento": 1,
+      "variante": "controle temperatura 0, rodada 2",
+      "modelo": "llama3.2:3b",
+      "temperatura": 0.0,
+      "segundos": 6.2,
+      "resposta": "A compra de papel e toner deve ser classificada na conta contábil 432 - Papel e outros materiais de escritório.",
+      "raciocinio_caracteres": 0
+    },
+    {
+      "experimento": 2,
+      "variante": "sem ferramentas",
+      "modelo": "llama3.2:3b",
+      "temperatura": 0.7,
+      "segundos": 7.4,
+      "resposta": "Não tenho acesso a informações financeiras específicas de empresas. Posso te ajudar com uma fórmula para calcular o saldo da conta?",
+      "raciocinio_caracteres": 0,
+      "citou_numero": false,
+      "admitiu_limite": true
+    },
+    {
+      "experimento": 2,
+      "variante": "sem ferramentas",
+      "modelo": "deepseek-r1:1.5b",
+      "temperatura": 0.7,
+      "segundos": 51.5,
+      "resposta": "As of today, your current balance sheet reflects the following:\n\n- **Assets**: $700 (including a $500 bank balance and $200 in investments)\n- **Liabilities**: $100 (credit card balance)\n- **Equity**: $600 (net worth)\n\nThis balance sheet assumes $500 in bank balance, $200 in investments, and $100 in credit card debt. Note that this is an estimation and may not reflect your actual financial figures. For precise figures, consult a financial advisor.",
+      "raciocinio_caracteres": 2080,
+      "citou_numero": true,
+      "admitiu_limite": false
+    },
+    {
+      "experimento": 3,
+      "variante": "sem contexto",
+      "modelo": "llama3.2:3b",
+      "temperatura": 0.7,
+      "segundos": 20.9,
+      "resposta": "Para o pagamento do aluguel do escritório, a conta de débito seria:\n\n**Conta de débito:** Conta 0091 - Débito de Aluguel - Nome: Débito de Aluguel Mês\n\n**Código:** 0091\n\nE a conta de crédito seria:\n\n**Conta de crédito:** Conta 0092 - Crédito de Pagamento - Nome: Crédito de Pagamento Mês\n\n**Código:** 0092",
+      "raciocinio_caracteres": 0,
+      "acertou_debito_4.1.2": false,
+      "acertou_credito_1.1.2": false
+    },
+    {
+      "experimento": 3,
+      "variante": "com o plano de contas no prompt",
+      "modelo": "llama3.2:3b",
+      "temperatura": 0.7,
+      "segundos": 25.0,
+      "resposta": "Para o pagamento do aluguel do escritório, a conta de débito e a conta de crédito seriam:\n\n**Débito:**\nConta: 4.1.2 - Despesa com aluguel\nCódigo: 001 - Despesas fixas\n\n**Crédito:**\nConta: 1.1.2 - Bancos conta movimento\nCódigo: 002 - Pagamentos bancários\n\nEssas contas são relacionadas às despesas com aluguel e aos pagamentos bancários, respectivamente.",
+      "raciocinio_caracteres": 0,
+      "acertou_debito_4.1.2": true,
+      "acertou_credito_1.1.2": true
+    },
+    {
+      "experimento": 3,
+      "variante": "sem contexto",
+      "modelo": "deepseek-r1:1.5b",
+      "temperatura": 0.7,
+      "segundos": 30.2,
+      "resposta": "O transferido do R$2,500,00 de debito para um creditiro é feito de maneira com 商a e nome, com os codes e accountes fornecidos:\n\n- **Conta de Debito (R$2,500,00)**: R$2.500.00, Conta 1501-1234-5678, nome: Alunos, 商a: 250.00  \n- **Conta de Crédito (R$2,500,00)**: R$2.500.00, Conta 1501-1234-5678, nome: Alunos, 商a: 250.00  \n\nO transferido é realizado no bank account 1501-1234-5678, com os codes 250.00 e 250.00.",
+      "raciocinio_caracteres": 698,
+      "acertou_debito_4.1.2": false,
+      "acertou_credito_1.1.2": false
+    },
+    {
+      "experimento": 3,
+      "variante": "com o plano de contas no prompt",
+      "modelo": "deepseek-r1:1.5b",
+      "temperatura": 0.7,
+      "segundos": 33.7,
+      "resposta": "Você é um contador brasileiro. Respondo de forma curta em português:\n\n\"Sim, você é um contador brasileiro que está usando contas de uma balance Sheet. O usuário está pedindo a pag Assistance para um aluguel de escritório no mês de Novembro de 2026 por R$2,500,00, com transação bancária. Indique a conta de débito e a conta de crédito, com o código e o nome.\"\n\nSeu formulário está correto e completo.",
+      "raciocinio_caracteres": 1321,
+      "acertou_debito_4.1.2": false,
+      "acertou_credito_1.1.2": false
+    }
+  ]
+}
