@@ -1,0 +1,37 @@
+[project]
+name = "accounting-agent"
+version = "0.1.0"
+description = "AccountingAgent (MeuAssistenteContábil): agente contábil do curso Engenharia de Agentes de IA em Produção (I2A2)"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Lucas Marques" }]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-core>=1.8.5",
+    "langchain-ollama>=1.2.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.optional-dependencies]
+# Para usar o GPT da OpenAI (como nos slides do curso) em vez de um modelo local.
+openai = ["langchain-openai>=1.0.0"]
+
+[project.scripts]
+primeira-chamada = "accounting_agent.primeira_chamada:main"
+experimentos = "accounting_agent.experimentos:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integracao: chama o LLM de verdade (precisa do Ollama rodando)",
+]

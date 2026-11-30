@@ -1,0 +1,19 @@
+# Segredos e configuração local
+.env
+
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
