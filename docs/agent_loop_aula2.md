@@ -4,7 +4,7 @@ Exercício "AccountingAgent 0.2 (Agent Loop)" da Aula 2 do curso Engenharia de A
 
 - **Quando:** 16/12/2026.
 - **Código:** [`src/accounting_agent/agents/agent_loop.py`](../src/accounting_agent/agents/agent_loop.py).
-- **Como rodar:** `uv run agente "Paguei o aluguel de R$ 2.500,00 pelo banco."`
+- **Como rodar:** `uv run agente --versao 0.2 "Paguei o aluguel de R$ 2.500,00 pelo banco."`
 - **Testes:** `uv run python -m pytest`. Os cenários usam um decisor roteirizado e não chamam o LLM.
 
 **Entregável da semana, segundo o notebook:** um agente Python que executa pelo menos duas etapas de raciocínio e ação, com estado, condição de término e tratamento de erro.

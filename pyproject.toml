@@ -1,6 +1,6 @@
 [project]
 name = "accounting-agent"
-version = "0.2.0"
+version = "0.3.0"
 description = "AccountingAgent (MeuAssistenteContábil): agente contábil do curso Engenharia de Agentes de IA em Produção (I2A2)"
 readme = "README.md"
 license = "MIT"
