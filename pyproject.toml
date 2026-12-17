@@ -1,6 +1,6 @@
 [project]
 name = "accounting-agent"
-version = "0.1.0"
+version = "0.2.0"
 description = "AccountingAgent (MeuAssistenteContábil): agente contábil do curso Engenharia de Agentes de IA em Produção (I2A2)"
 readme = "README.md"
 license = "MIT"
@@ -20,6 +20,7 @@ openai = ["langchain-openai>=1.0.0"]
 [project.scripts]
 primeira-chamada = "accounting_agent.primeira_chamada:main"
 experimentos = "accounting_agent.experimentos:main"
+agente = "accounting_agent.agents.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14.0"]
